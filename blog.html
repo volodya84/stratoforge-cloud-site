@@ -7,9 +7,17 @@
     <meta name="author" content="StratoForge Cloud">
     <meta name="robots" content="index, follow">
     <title>StratoForge Cloud Blog | Cloud & AI Insights</title>
+    <link rel="canonical" href="https://stratoforge.cloud/blog">
+    <meta property="og:title" content="StratoForge Cloud Blog | Cloud & AI Insights">
+    <meta property="og:description" content="Expert insights on cloud and AI consulting, security, migrations, and cost optimization">
+    <meta property="og:image" content="https://stratoforge.cloud/og-image.jpg">
+    <meta property="og:url" content="https://stratoforge.cloud/blog">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;700;800&display=swap" rel="stylesheet">
     <link href="css/tailwind.css" rel="stylesheet">
-    <link rel="icon" type="image/x-icon" href="https://stratoforge.cloud/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <style>
         .navbar { background: linear-gradient(to right, #1E3A8A, #F97316); padding: 0.5rem 1rem; }
         .nav-link { position: relative; padding-bottom: 0.25rem; }
@@ -72,7 +80,7 @@
     <!-- Navbar -->
     <nav class="navbar fixed w-full top-0 z-50">
         <div class="container mx-auto px-4 py-3 flex justify-between items-center">
-            <a class='flex items-center' href='index.html#home'>
+            <a class='flex items-center' href='/'>
                 <svg class="w-10 h-10 mr-2" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="StratoForge Cloud Sleek Logo">
                     <path d="M20 60C20 40 35 30 50 30C65 30 80 40 80 60C80 75 70 85 60 90H40C30 85 20 75 20 60Z" fill="url(#cloudGradient)"/>
                     <path d="M30 65C30 50 40 45 50 45C60 45 70 50 70 65C70 73 65 78 60 80H40C35 78 30 73 30 65Z" fill="#1E3A8A"/>
@@ -87,12 +95,12 @@
                 <span class="text-xl font-extrabold text-white">StratoForge Cloud</span>
             </a>
             <div class="flex space-x-4">
-                <a class='nav-link text-white font-bold text-base' href='index.html#home'>Home</a>
-                <a class='nav-link text-white font-bold text-base' href='index.html#services'>Services</a>
-                <a class='nav-link text-white font-bold text-base' href='index.html#case-studies'>Cases</a>
-                <a class='nav-link text-white font-bold text-base' href='index.html#about'>About</a>
-                <a class='nav-link text-white font-bold text-base' href='index.html#blog'>Blog</a>
-                <a class='nav-link text-white font-bold text-base' href='index.html#contact'>Contact</a>
+                <a class='nav-link text-white font-bold text-base' href='/#home'>Home</a>
+                <a class='nav-link text-white font-bold text-base' href='/#services'>Services</a>
+                <a class='nav-link text-white font-bold text-base' href='/#approach'>Approach</a>
+                <a class='nav-link text-white font-bold text-base' href='/#about'>About</a>
+                <a class='nav-link text-white font-bold text-base' href='/blog'>Blog</a>
+                <a class='nav-link text-white font-bold text-base' href='/#contact'>Contact</a>
             </div>
         </div>
     </nav>
@@ -170,7 +178,7 @@ resource "aws_subnet" "app_tier" {
                         <li>Monitoring without response capability is just expensive logging</li>
                         <li>The cost of prevention is always less than the cost of recovery</li>
                     </ol>
-                    <p class="text-lg font-extralight mb-4">Need a cloud security architecture assessment? <a class='text-blue-600 hover:text-orange-500 inline-block font-semibold' href='index.html#contact'>Contact us for a complimentary security posture review</a>.</p>
+                    <p class="text-lg font-extralight mb-4">Need a cloud security architecture assessment? <a class='text-blue-600 hover:text-orange-500 inline-block font-semibold' href='/#contact'>Contact us for a complimentary security posture review</a>.</p>
                     <div class="flex space-x-4 mb-4">
                         <a href="https://x.com/intent/tweet?text=The%20Hidden%20Costs%20of%20Poor%20Cloud%20Security%20Architecture%3A%20A%20%242M%20Lesson%20by%20StratoForge%20Cloud&url=https://stratoforge.cloud/blog#post-1" class="text-blue-600 hover:text-orange-500 font-semibold flex items-center" target="_blank" aria-label="Share on X">
                             <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
@@ -181,7 +189,7 @@ resource "aws_subnet" "app_tier" {
                             Share on LinkedIn
                         </a>
                     </div>
-                    <a aria-label='Back to Blog' class='text-blue-600 hover:text-orange-500 font-semibold' href='index.html#blog'>Back to Blog</a>
+                    <a aria-label='Back to Home' class='text-blue-600 hover:text-orange-500 font-semibold' href='/'>Back to Home</a>
                 </div>
                 <div id="post-2" class="bg-white p-6 rounded-xl shadow-lg">
                     <h2 class="text-3xl font-bold mb-4 text-blue-900">Why Your Multi-Cloud Strategy is Bleeding Money (And How to Fix It)</h2>
@@ -313,7 +321,7 @@ resource "azurerm_virtual_machine" "app_server" {
                             Share on LinkedIn
                         </a>
                     </div>
-                    <a aria-label='Back to Blog' class='text-blue-600 hover:text-orange-500 font-semibold' href='index.html#blog'>Back to Blog</a>
+                    <a aria-label='Back to Home' class='text-blue-600 hover:text-orange-500 font-semibold' href='/'>Back to Home</a>
                 </div>
                 <div id="post-3" class="bg-white p-6 rounded-xl shadow-lg">
                     <h2 class="text-3xl font-bold mb-4 text-blue-900">Zero Trust Architecture: Beyond the Buzzword - A Practical Implementation Guide</h2>
@@ -371,29 +379,21 @@ def evaluate_access_request(user, resource, context):
                     </code></pre>
                     <p class="text-lg font-extralight mb-2"><strong>Pillar 2: Network Micro-Segmentation</strong></p>
                     <p class="text-lg font-extralight mb-4">Traditional VLANs create large trust zones. Zero trust requires application-level segmentation.</p>
-                    <p class="text-lg font-extralight mb-2"><em>Palo Alto Implementation Example:</em></p>
+                    <p class="text-lg font-extralight mb-2"><em>Palo Alto Implementation Concept:</em></p>
                     <p class="text-lg font-extralight mb-4">In a traditional network, your accounting system might be accessible from any corporate device. In zero trust, access is restricted to specific users, specific devices, at specific times, with continuous monitoring.</p>
-                    <pre class="bg-gray-100 p-2 sm:p-4 rounded mb-4 w-full overflow-x-auto text-sm sm:text-base"><code>
-# Palo Alto Security Policy Example
-rule "accounting-access" {
-    source_zone = "corporate-devices"
-    destination_zone = "accounting-servers"
-    
-    source_user = ["accounting-team", "finance-managers"]
-    source_device = managed_devices_only
-    
-    application = ["quickbooks", "sage", "custom-erp"]
-    service = ["tcp-443", "tcp-1433"]
-    
-    time_restrictions = "business-hours-only"
-    
-    action = "allow"
-    log_setting = "detailed-logging"
-    
-    advanced_threat_protection = "enabled"
-    file_blocking = "financial-data-profile"
-}
-                    </code></pre>
+                    <p class="text-lg font-extralight mb-4"><strong>Key Policy Elements (conceptual representation):</strong></p>
+                    <ul class="text-lg font-extralight mb-4 list-disc list-inside ml-4">
+                        <li><strong>Source Zone:</strong> corporate-devices</li>
+                        <li><strong>Destination Zone:</strong> accounting-servers</li>
+                        <li><strong>Source Users:</strong> accounting-team, finance-managers (identity-based access)</li>
+                        <li><strong>Device Posture:</strong> managed devices only (endpoint compliance check)</li>
+                        <li><strong>Applications:</strong> quickbooks, sage, custom-erp (application-level filtering)</li>
+                        <li><strong>Services:</strong> HTTPS (tcp-443), SQL Server (tcp-1433)</li>
+                        <li><strong>Time Restrictions:</strong> business-hours-only (temporal access control)</li>
+                        <li><strong>Action:</strong> allow with detailed logging</li>
+                        <li><strong>Advanced Threat Protection:</strong> enabled</li>
+                        <li><strong>File Blocking:</strong> financial-data-profile</li>
+                    </ul>
                     <p class="text-lg font-extralight mb-2"><strong>Pillar 3: Data-Centric Protection</strong></p>
                     <p class="text-lg font-extralight mb-4">Protect data wherever it lives, not just where it's stored.</p>
                     <p class="text-lg font-extralight mb-2"><em>Key Implementation Components:</em></p>
@@ -518,7 +518,7 @@ rule "accounting-access" {
                             Share on LinkedIn
                         </a>
                     </div>
-                    <a aria-label='Back to Blog' class='text-blue-600 hover:text-orange-500 font-semibold' href='index.html#blog'>Back to Blog</a>
+                    <a aria-label='Back to Home' class='text-blue-600 hover:text-orange-500 font-semibold' href='/'>Back to Home</a>
                 </div>
             </div>
         </div>
@@ -527,7 +527,11 @@ rule "accounting-access" {
     <!-- Footer -->
     <footer class="bg-blue-900 text-white py-8">
         <div class="container mx-auto px-4 text-center">
-            <p class="text-lg font-extralight">© 2025 StratoForge Cloud. All rights reserved.</p>
+            <p class="text-lg font-extralight">© 2026 III LLC dba StratoForge Cloud. All rights reserved.</p>
+            <p class="text-sm font-extralight mt-2">
+                <a href="privacy" class="text-white hover:text-orange-500 transition">Privacy Policy</a> | 
+                <a href="terms" class="text-white hover:text-orange-500 transition">Terms of Service</a>
+            </p>
             <div class="mt-6 flex justify-center space-x-4">
                 <a href="https://x.com/StratoForge" class="text-blue-600 hover:text-orange-500 transform hover:scale-110 transition" aria-label="Follow StratoForge Cloud on X">
                     <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
