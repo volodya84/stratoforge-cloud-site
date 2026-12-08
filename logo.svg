@@ -1,0 +1,11 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M20 60C20 40 35 30 50 30C65 30 80 40 80 60C80 75 70 85 60 90H40C30 85 20 75 20 60Z" fill="url(#cloudGradient)"/>
+    <path d="M30 65C30 50 40 45 50 45C60 45 70 50 70 65C70 73 65 78 60 80H40C35 78 30 73 30 65Z" fill="#1E3A8A"/>
+    <path d="M65 50L70 45L75 55L65 60L60 55L65 50Z" fill="#16A34A"/>
+    <defs>
+        <linearGradient id="cloudGradient" x1="20" y1="30" x2="80" y2="90" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#1E3A8A"/>
+            <stop offset="1" stop-color="#F97316"/>
+        </linearGradient>
+    </defs>
+</svg>
