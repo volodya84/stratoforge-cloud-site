@@ -10,8 +10,12 @@ export default function AssessmentSheet() {
     <figure className="sheet" id="sample">
       <div className="sheet-bar">
         <div>
-          <p className="sheet-kicker">StratoForge Cloud · Assessment excerpt</p>
-          <p className="sheet-title">Sheet 02 · Trust boundaries</p>
+          <p className="sheet-kicker">
+            <span>StratoForge Cloud ·</span> <span>Assessment excerpt</span>
+          </p>
+          <p className="sheet-title">
+            <span>Sheet 02 ·</span> <span>Trust boundaries</span>
+          </p>
         </div>
         <span className="sheet-tag">Example</span>
       </div>
@@ -85,7 +89,7 @@ export default function AssessmentSheet() {
 
       <figcaption className="findings">
         <div>
-          <h3>Observation</h3>
+          <p className="finding-label">Observation</p>
           <p>
             {proposed
               ? 'The proposed path sends app-to-data traffic through VM-Series, and the security group stays as the coarse allow-list.'
@@ -93,7 +97,7 @@ export default function AssessmentSheet() {
           </p>
         </div>
         <div>
-          <h3>Recommendation</h3>
+          <p className="finding-label">Recommendation</p>
           <p>
             Place VM-Series interfaces on the app and data tiers. Point those route tables at the firewall. Log every permitted flow.
           </p>

@@ -38,7 +38,7 @@ export default function Nav() {
     </a>
     <header className="nav">
       <div className="nav-inner">
-        <Link to="/" onClick={close} aria-label="StratoForge Cloud home">
+        <Link className="brand-link" to="/" onClick={close} aria-label="StratoForge Cloud home">
           <Logo />
         </Link>
 
