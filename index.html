@@ -1,322 +1,62 @@
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="StratoForge Cloud: Premier hybrid cloud and AI consulting for AWS migrations, Palo Alto Security, and Azure solutions. Call (866) 310-2884 for a free consultation.">
-    <meta name="keywords" content="cloud consulting, AI consulting, hybrid cloud solutions, AWS migration services, Palo Alto Security consulting, Azure consulting, AI security, cloud security, serverless architecture, cloud cost optimization, enterprise AI strategies">
-    <meta name="author" content="StratoForge Cloud">
-    <meta name="robots" content="index, follow">
-    <title>StratoForge Cloud | Premium Cloud & AI Consulting Solutions</title>
-    <link rel="canonical" href="https://stratoforge.cloud/">
-    <meta property="og:title" content="StratoForge Cloud | Premium Cloud & AI Consulting Solutions">
-    <meta property="og:description" content="Premier hybrid cloud and AI consulting for AWS migrations, Palo Alto Security, and Azure solutions. Call (866) 310-2884 for a free consultation.">
-    <meta property="og:image" content="https://stratoforge.cloud/og-image.jpg">
-    <meta property="og:url" content="https://stratoforge.cloud/">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="StratoForge Cloud | Premium Cloud & AI Consulting Solutions">
-    <meta name="twitter:description" content="Premier hybrid cloud and AI consulting for AWS migrations, Palo Alto Security, and Azure solutions.">
-    <meta name="twitter:image" content="https://stratoforge.cloud/og-image.jpg">
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;700;800&display=swap" rel="stylesheet">
-    <link href="css/tailwind.css" rel="stylesheet">
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <style>
-        .navbar { background: linear-gradient(to right, #1E3A8A, #F97316); padding: 0.5rem 1rem; }
-        .nav-link { position: relative; padding-bottom: 0.25rem; }
-        .nav-link::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: #2563EB; transition: width 0.3s ease; }
-        .nav-link:hover::after { width: 100%; }
-        .fade-in { opacity: 1; transform: none; display: block; transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
-        .fade-in.visible { opacity: 1; transform: translateY(0); }
-        pre { overflow-x: auto; white-space: pre; }
-        code { white-space: pre-wrap; display: block; }
-        .floating-cta {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            background: linear-gradient(to right, #1E3A8A, #F97316);
-            color: white;
-            padding: 10px 20px;
-            border-radius: 50px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-            display: none;
-            z-index: 1000;
-        }
-        .floating-cta.visible {
-            display: block;
-        }
-    </style>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StratoForge Cloud — AWS, Azure, and Palo Alto networks</title>
+    <meta
+      name="description"
+      content="StratoForge Cloud is the infrastructure practice of III LLC. We design and build AWS, Azure, and Palo Alto networks, and hand over the diagram, the findings, and the runbook."
+    />
+    <link rel="canonical" href="https://stratoforge.cloud/" />
+    <meta property="og:title" content="StratoForge Cloud — AWS, Azure, and Palo Alto networks" />
+    <meta
+      property="og:description"
+      content="Architecture, migration, and Palo Alto security for AWS and Azure. Engagements end with a diagram, findings, and a runbook."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://stratoforge.cloud/" />
+    <meta property="og:image" content="https://stratoforge.cloud/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="StratoForge Cloud assessment excerpt: a sample VPC with VM-Series on the path between app and data." />
+    <meta property="og:site_name" content="StratoForge Cloud" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="StratoForge Cloud — AWS, Azure, and Palo Alto networks" />
+    <meta
+      name="twitter:description"
+      content="Architecture, migration, and Palo Alto security for AWS and Azure. Engagements end with a diagram, findings, and a runbook."
+    />
+    <meta name="twitter:image" content="https://stratoforge.cloud/og-image.png" />
+    <meta name="theme-color" content="#07141C" />
     <script type="application/ld+json">
-    {
+      {
         "@context": "https://schema.org",
-        "@type": "Organization",
+        "@type": "ProfessionalService",
         "name": "StratoForge Cloud",
         "url": "https://stratoforge.cloud",
-        "logo": "https://stratoforge.cloud/logo.png",
-        "contactPoint": {
-            "@type": "ContactPoint",
-            "telephone": "(866) 310-2884",
-            "contactType": "Customer Service",
-            "email": "info@stratoforge.cloud",
-            "availableLanguage": "English"
+        "logo": "https://stratoforge.cloud/apple-touch-icon.png",
+        "image": "https://stratoforge.cloud/og-image.png",
+        "description": "Cloud architecture, migration, and Palo Alto security for AWS and Azure.",
+        "email": "info@stratoforge.cloud",
+        "telephone": "+1-866-310-2884",
+        "areaServed": "US",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "III LLC"
         },
-        "sameAs": ["https://x.com/StratoForge", "https://www.linkedin.com/company/stratoforge-cloud/"]
-    }
+        "sameAs": [
+          "https://www.linkedin.com/company/stratoforge-cloud/",
+          "https://x.com/StratoForge",
+          "https://www.stratoforge.ai"
+        ]
+      }
     </script>
-</head>
-<body class="bg-gray-200 font-['Manrope']">
-    <!-- Floating CTA -->
-    <a href="#contact" class="floating-cta" id="floating-cta">Get a Free Consultation</a>
-
-    <!-- Navbar -->
-    <nav class="navbar fixed w-full top-0 z-50">
-        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
-            <a href="#home" class="flex items-center">
-                <svg class="w-10 h-10 mr-2" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="StratoForge Cloud Sleek Logo">
-                    <path d="M20 60C20 40 35 30 50 30C65 30 80 40 80 60C80 75 70 85 60 90H40C30 85 20 75 20 60Z" fill="url(#cloudGradient)"/>
-                    <path d="M30 65C30 50 40 45 50 45C60 45 70 50 70 65C70 73 65 78 60 80H40C35 78 30 73 30 65Z" fill="#1E3A8A"/>
-                    <path d="M65 50L70 45L75 55L65 60L60 55L65 50Z" fill="#16A34A"/>
-                    <defs>
-                        <linearGradient id="cloudGradient" x1="20" y1="30" x2="80" y2="90" gradientUnits="userSpaceOnUse">
-                            <stop stop-color="#1E3A8A"/>
-                            <stop offset="1" stop-color="#F97316"/>
-                        </linearGradient>
-                    </defs>
-                </svg>
-                <span class="text-xl font-extrabold text-white">StratoForge Cloud</span>
-            </a>
-            <div class="flex space-x-4">
-                <a href="#home" class="nav-link text-white font-bold text-base">Home</a>
-                <a href="#services" class="nav-link text-white font-bold text-base">Services</a>
-                <a href="#approach" class="nav-link text-white font-bold text-base">Approach</a>
-                <a href="#about" class="nav-link text-white font-bold text-base">About</a>
-                <a href="blog" class="nav-link text-white font-bold text-base">Blog</a>
-                <a href="#contact" class="nav-link text-white font-bold text-base">Contact</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="min-h-screen flex items-center justify-center bg-gray-200" style="background-image: url('lukasz-lada-LtWFFVi1RXQ-unsplash.jpg'); background-size: cover; background-position: center;">
-        <div class="container mx-auto px-4 text-center">
-            <h1 class="text-5xl font-extrabold text-blue-900 mb-4 leading-tight">Innovate Confidently with StratoForge: Hybrid Cloud & AI Consulting</h1>
-            <p class="text-xl font-extralight text-gray-800 mb-6 max-w-xl mx-auto">Premier Cloud & AI Consultants for Your Enterprise—Specializing in AWS, Azure, and Palo Alto Security</p>
-            <div class="flex justify-center space-x-4">
-                <a href="#contact" class="bg-gradient-to-r from-blue-900 to-orange-500 text-white font-bold py-2 px-4 rounded-full hover:from-blue-800 hover:to-orange-400 transition">Engage Our Experts</a>
-                <a href="#services" class="border-2 border-blue-900 text-blue-900 font-bold py-2 px-4 rounded-full hover:bg-blue-900 hover:text-white transition">Explore Services</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="py-20 bg-white fade-in">
-        <div class="container mx-auto px-4">
-            <h2 class="text-5xl font-extrabold text-center mb-12 text-blue-900">Our Services</h2>
-            <p class="text-xl font-extralight text-center mb-12 max-w-3xl mx-auto">At StratoForge Cloud, we deliver cutting-edge solutions to optimize your cloud infrastructure and AI capabilities.</p>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="p-6 bg-gray-100 rounded-xl card shadow-lg">
-                    <i class="fas fa-cloud text-4xl text-blue-900 mb-4"></i>
-                    <h3 class="text-2xl font-bold mb-4 text-blue-900">AWS Migration & Optimization</h3>
-                    <p class="text-lg font-extralight mb-2">Seamless migrations to AWS with cost optimization and serverless architecture—zero downtime, maximum efficiency.</p>
-                    <h4 class="text-lg font-semibold mb-2 text-blue-900">Why Choose Us for AWS Migration?</h4>
-                    <ul class="text-lg font-extralight list-disc list-inside">
-                        <li>Proven expertise in enterprise-grade AWS migration strategies.</li>
-                        <li>Zero-downtime deployments using AWS Migration Hub.</li>
-                        <li>Cost optimization through serverless architecture and auto-scaling.</li>
-                        <li>Enhanced security with IAM roles and VPC configurations.</li>
-                    </ul>
-                    <a href="#contact" class="mt-4 inline-block bg-gradient-to-r from-blue-900 to-orange-500 text-white font-bold py-2 px-4 rounded-full hover:from-blue-800 hover:to-orange-400 transition">Contact Us Today</a>
-                </div>
-                <div class="p-6 bg-gray-100 rounded-xl card shadow-lg">
-                    <i class="fas fa-shield-alt text-4xl text-blue-900 mb-4"></i>
-                    <h3 class="text-2xl font-bold mb-4 text-blue-900">Palo Alto Security Consulting</h3>
-                    <p class="text-lg font-extralight mb-2">Next-gen firewall deployment, micro-segmentation, and zero trust architecture for bulletproof cloud security.</p>
-                    <h4 class="text-lg font-semibold mb-2 text-blue-900">Our Security Solutions</h4>
-                    <ul class="text-lg font-extralight list-disc list-inside">
-                        <li>Advanced firewall deployment with Palo Alto VM-Series.</li>
-                        <li>Zero trust architecture for enhanced protection.</li>
-                        <li>Micro-segmentation to reduce attack surfaces.</li>
-                        <li>Real-time threat detection with Cortex XDR.</li>
-                    </ul>
-                    <a href="#contact" class="mt-4 inline-block bg-gradient-to-r from-blue-900 to-orange-500 text-white font-bold py-2 px-4 rounded-full hover:from-blue-800 hover:to-orange-400 transition">Contact Us Today</a>
-                </div>
-                <div class="p-6 bg-gray-100 rounded-xl card shadow-lg">
-                    <i class="fas fa-robot text-4xl text-blue-900 mb-4"></i>
-                    <h3 class="text-2xl font-bold mb-4 text-blue-900">Azure & AI-Driven Solutions</h3>
-                    <p class="text-lg font-extralight mb-2">Harness Azure for scalable infrastructure and AI-driven insights to transform your business operations.</p>
-                    <h4 class="text-lg font-semibold mb-2 text-blue-900">AI-Powered Transformation</h4>
-                    <ul class="text-lg font-extralight list-disc list-inside">
-                        <li>Scalable Azure infrastructure for enterprise needs.</li>
-                        <li>AI-driven analytics for actionable insights.</li>
-                        <li>Custom AI solutions for business automation.</li>
-                        <li>Seamless integration with existing systems.</li>
-                    </ul>
-                    <a href="#contact" class="mt-4 inline-block bg-gradient-to-r from-blue-900 to-orange-500 text-white font-bold py-2 px-4 rounded-full hover:from-blue-800 hover:to-orange-400 transition">Contact Us Today</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- How We Work Section -->
-    <section id="approach" class="py-20 bg-gray-200 fade-in">
-        <div class="container mx-auto px-4">
-            <h2 class="text-5xl font-extrabold text-center mb-12 text-blue-900">How We Work</h2>
-            <p class="text-xl font-extralight text-center mb-12 max-w-3xl mx-auto">StratoForge Cloud delivers pragmatic, hands-on cloud and security consulting. We work directly with your team to design, implement, and secure your infrastructure—no fluff, just results.</p>
-            
-            <div class="mb-16">
-                <h3 class="text-3xl font-bold text-center mb-8 text-blue-900">Our Engagement Approach</h3>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div class="p-6 bg-white rounded-xl shadow-lg">
-                        <div class="text-4xl mb-4 text-center">🔍</div>
-                        <h4 class="text-xl font-bold mb-2 text-blue-900 text-center">Discovery & Assessment</h4>
-                        <p class="text-lg font-extralight">We start by understanding your environment, goals, and constraints. No cookie-cutter solutions—every engagement is tailored to your specific needs.</p>
-                    </div>
-                    <div class="p-6 bg-white rounded-xl shadow-lg">
-                        <div class="text-4xl mb-4 text-center">🛠️</div>
-                        <h4 class="text-xl font-bold mb-2 text-blue-900 text-center">Design & Implementation</h4>
-                        <p class="text-lg font-extralight">We architect and deploy solutions that balance security, performance, and cost. Hands-on work, clear documentation, knowledge transfer included.</p>
-                    </div>
-                    <div class="p-6 bg-white rounded-xl shadow-lg">
-                        <div class="text-4xl mb-4 text-center">📊</div>
-                        <h4 class="text-xl font-bold mb-2 text-blue-900 text-center">Review & Optimization</h4>
-                        <p class="text-lg font-extralight">We validate, test, and optimize. You get working infrastructure, runbooks, and the confidence to operate independently.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div>
-                <h3 class="text-3xl font-bold text-center mb-8 text-blue-900">Fixed-Scope Service Offerings</h3>
-                <div class="space-y-8">
-                    <div class="p-6 bg-white rounded-xl shadow-lg">
-                        <h4 class="text-2xl font-bold mb-4 text-blue-900">Cloud Network Security Assessment</h4>
-                        <p class="text-lg font-extralight mb-4">Comprehensive review of your AWS, Azure, or hybrid cloud network architecture, security posture, and compliance readiness. Includes architecture diagrams, risk assessment, and prioritized remediation roadmap.</p>
-                        <p class="text-base font-semibold text-blue-900">Deliverables: Security assessment report, architecture review, remediation plan</p>
-                        <a href="#contact" class="mt-4 inline-block bg-gradient-to-r from-blue-900 to-orange-500 text-white font-bold py-2 px-4 rounded-full hover:from-blue-800 hover:to-orange-400 transition">Learn More</a>
-                    </div>
-                    <div class="p-6 bg-white rounded-xl shadow-lg">
-                        <h4 class="text-2xl font-bold mb-4 text-blue-900">AI Readiness & Security Assessment</h4>
-                        <p class="text-lg font-extralight mb-4">Evaluate your organization's readiness to adopt AI/ML workloads securely. Covers data governance, model security, infrastructure requirements, and compliance considerations for regulated industries.</p>
-                        <p class="text-base font-semibold text-blue-900">Deliverables: Readiness report, security gap analysis, AI adoption roadmap</p>
-                        <a href="#contact" class="mt-4 inline-block bg-gradient-to-r from-blue-900 to-orange-500 text-white font-bold py-2 px-4 rounded-full hover:from-blue-800 hover:to-orange-400 transition">Learn More</a>
-                    </div>
-                    <div class="p-6 bg-white rounded-xl shadow-lg">
-                        <h4 class="text-2xl font-bold mb-4 text-blue-900">Compliance-Safe AI Agent Development</h4>
-                        <p class="text-lg font-extralight mb-4">Need AI agents built for regulated industries? Our sister brand <a href="https://www.stratoforge.ai" target="_blank" rel="noopener" class="text-blue-600 hover:text-orange-500 font-semibold">StratoForge AI</a> specializes in secure, compliant AI agent solutions for healthcare, finance, and legal sectors.</p>
-                        <p class="text-base font-semibold text-blue-900">Visit <a href="https://www.stratoforge.ai" target="_blank" rel="noopener" class="text-blue-600 hover:text-orange-500">stratoforge.ai</a> to learn more</p>
-                        <a href="https://www.stratoforge.ai" target="_blank" rel="noopener" class="mt-4 inline-block bg-gradient-to-r from-blue-900 to-orange-500 text-white font-bold py-2 px-4 rounded-full hover:from-blue-800 hover:to-orange-400 transition">Visit StratoForge AI</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="py-20 bg-white fade-in">
-        <div class="container mx-auto px-4 text-center">
-            <h2 class="text-5xl font-extrabold mb-12 text-blue-900">About StratoForge Cloud</h2>
-            <p class="text-xl font-extralight mb-6 max-w-3xl mx-auto">StratoForge Cloud is a premier cloud and AI consulting firm operated by III LLC, dedicated to empowering businesses with secure, scalable, and innovative solutions. Our team brings ~19 years of experience in network and cloud security, with deep expertise in AWS, Azure, Palo Alto Networks, Prisma Cloud, and Terraform, backed by PCNSE and AWS Solutions Architect certifications. <span class="inline-block bg-blue-900 text-white text-sm font-semibold px-3 py-1 rounded-full">AWS Certified Partner</span></p>
-            <p class="text-xl font-extralight mb-12 max-w-3xl mx-auto">Our mission is to transform your cloud journey with enterprise-grade strategies that prioritize security, cost-efficiency, and performance.</p>
-            <a href="#contact" class="bg-gradient-to-r from-blue-900 to-orange-500 text-white font-bold py-3 px-6 rounded-full hover:from-blue-800 hover:to-orange-400 transition">Contact Us Today</a>
-        </div>
-    </section>
-
-    <!-- Blog Section -->
-    <section id="blog" class="py-20 bg-gray-200 fade-in">
-        <div class="container mx-auto px-4">
-            <h2 class="text-5xl font-extrabold text-center mb-12 text-blue-900">Cloud & AI Insights</h2>
-            <p class="text-xl font-extralight text-center mb-12 max-w-3xl mx-auto">Stay ahead with expert insights from StratoForge Cloud’s blog.</p>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="p-6 bg-white rounded-xl card shadow-lg">
-                    <h3 class="text-xl font-bold mb-4 text-blue-900">The Hidden Costs of Poor Cloud Security Architecture: A $2M Lesson</h3>
-                    <p class="text-base font-extralight mb-4">Learn from a $2.1M ransomware attack caused by poor cloud security architecture, with practical steps to avoid similar mistakes.</p>
-                    <a href="blog#post-1" class="text-blue-600 hover:text-orange-500 font-semibold">Read More</a>
-                </div>
-                <div class="p-6 bg-white rounded-xl card shadow-lg">
-                    <h3 class="text-xl font-bold mb-4 text-blue-900">Why Your Multi-Cloud Strategy is Bleeding Money (And How to Fix It)</h3>
-                    <p class="text-base font-extralight mb-4">Discover the five most expensive multi-cloud mistakes and how to optimize your cloud spend with unified architecture.</p>
-                    <a href="blog#post-2" class="text-blue-600 hover:text-orange-500 font-semibold">Read More</a>
-                </div>
-                <div class="p-6 bg-white rounded-xl card shadow-lg">
-                    <h3 class="text-xl font-bold mb-4 text-blue-900">Zero Trust Architecture: Beyond the Buzzword</h3>
-                    <p class="text-base font-extralight mb-4">A practical guide to implementing zero trust architecture with real-world examples and code snippets.</p>
-                    <a href="blog#post-3" class="text-blue-600 hover:text-orange-500 font-semibold">Read More</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Lead Magnet Section -->
-    <section id="lead-magnet" class="py-20 bg-gray-200 fade-in">
-        <div class="container mx-auto px-4 text-center">
-            <h2 class="text-5xl font-extrabold mb-12 text-blue-900">Free Resource: Top 5 Cloud Security Mistakes to Avoid</h2>
-            <p class="text-xl font-extralight mb-6 max-w-3xl mx-auto">Download our free eBook to learn how to protect your cloud infrastructure from costly mistakes.</p>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfBDm1P6b3n9kk3JSI9oI1F9mljbxLMcleIgHruw0hQVVZr1A/viewform?usp=header" target="_blank" class="bg-gradient-to-r from-blue-900 to-orange-500 text-white font-bold py-3 px-6 rounded-full hover:from-blue-800 hover:to-orange-400 transition">Download Now</a>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 bg-white fade-in">
-        <div class="container mx-auto px-4 text-center">
-            <h2 class="text-5xl font-extrabold mb-12 text-blue-900">Get in Touch</h2>
-            <p class="text-xl font-extralight mb-6 max-w-3xl mx-auto">Ready to transform your cloud infrastructure? Contact StratoForge Cloud for a free consultation.</p>
-            <p class="text-lg font-extralight mb-2">📞 Toll-Free: (866) 310-2884</p>
-            <p class="text-lg font-extralight mb-2">📧 Email: <a href="mailto:info@stratoforge.cloud" class="text-blue-600 hover:text-orange-500">info@stratoforge.cloud</a></p>
-            <p class="text-lg font-extralight mb-2">📍 Location: Serving clients nationwide remotely</p>
-            <p class="mt-2 text-lg font-extralight">Chat with Us: <a href="https://1522.3cx.cloud/callus/#StratoForgeSupport" class="text-blue-600 hover:text-orange-500 transition" aria-label="Chat with StratoForge Cloud">Click Here</a></p>
-            <p class="mt-2 text-lg font-extralight">Follow us on LinkedIn: <a href="https://www.linkedin.com/company/stratoforge-cloud/" class="text-blue-600 hover:text-orange-500 transition" aria-label="Follow StratoForge Cloud on LinkedIn">@StratoForgeCloud</a></p>
-            <p class="mt-2 text-lg font-extralight">Follow us on X: <a href="https://x.com/StratoForge" class="text-blue-600 hover:text-orange-500 transition" aria-label="Follow StratoForge Cloud on X">@StratoForge</a></p>
-        </div>
-    </section>
-
-
-    <!-- Footer -->
-    <footer class="bg-blue-900 text-white py-8">
-        <div class="container mx-auto px-4 text-center">
-            <p class="text-lg font-extralight">© 2026 III LLC dba StratoForge Cloud. All rights reserved.</p>
-            <p class="text-sm font-extralight mt-2">
-                <a href="privacy" class="text-white hover:text-orange-500 transition">Privacy Policy</a> | 
-                <a href="terms" class="text-white hover:text-orange-500 transition">Terms of Service</a>
-            </p>
-            <div class="mt-6 flex justify-center space-x-4">
-                <a href="https://x.com/StratoForge" class="text-blue-600 hover:text-orange-500 transform hover:scale-110 transition" aria-label="Follow StratoForge Cloud on X">
-                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                </a>
-                <a href="https://www.linkedin.com/company/stratoforge-cloud/" class="text-blue-600 hover:text-orange-500 transform hover:scale-110 transition" aria-label="Follow StratoForge Cloud on LinkedIn">
-                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg>
-                </a>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Floating CTA Script -->
-    <script>
-        window.addEventListener('DOMContentLoaded', () => {
-            const anchors = document.querySelectorAll('a[href*="#"]');
-            anchors.forEach(anchor => {
-                if (anchor.getAttribute('href').startsWith('#')) {
-                    anchor.addEventListener('click', (e) => {
-                        e.preventDefault();
-                        const targetId = anchor.getAttribute('href').substring(1);
-                        const target = document.getElementById(targetId);
-                        if (target) {
-                            target.scrollIntoView({ behavior: 'smooth' });
-                            history.pushState(null, null, '#' + targetId);
-                        }
-                    });
-                }
-            });
-
-            // Floating CTA visibility
-            const floatingCta = document.getElementById('floating-cta');
-            window.addEventListener('scroll', () => {
-                if (window.scrollY > 300) {
-                    floatingCta.classList.add('visible');
-                } else {
-                    floatingCta.classList.remove('visible');
-                }
-            });
-        });
-    </script>
-</body>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
